@@ -1,8 +1,8 @@
 ---
-title: 'API definition-native AI testing: Support faster, confident shipping with
-  your existing Swagger and OpenAPI specification'
-link: https://smartbear.com/blog/api-definition-native-ai-testing-support-faster-confident-shipping-with-your-existing-swagger-and-openapi-specification/
-published: '2026-07-24'
+title: 'One interface for API contracts, test coverage, and production signal: Build
+  AI quality workflows with the SmartBear MCP Server on Amazon Bedrock AgentCore'
+link: https://smartbear.com/blog/one-interface-for-api-contracts-test-coverage-and-production-signal-build-ai-quality-workflows-with-the-smartbear-mcp-server-on-amazon-bedrock-agentcore/
+published: '2026-08-12'
 provider: bugsnag
 repo: https://github.com/api-evangelist/bugsnag
 domain: smartbear.com

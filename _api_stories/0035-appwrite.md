@@ -1,7 +1,7 @@
 ---
-title: 'Announcing MCP Events: your agent hears about changes in your Appwrite project'
-link: https://appwrite.io/blog/post/announcing-mcp-events
-published: '2026-10-19'
+title: 'October product update: Passkeys, MCP and more'
+link: https://appwrite.io/blog/post/october-product-update-passkeys-mcp-and-more
+published: '2026-11-04'
 provider: appwrite
 repo: https://github.com/api-evangelist/appwrite
 domain: appwrite.io
