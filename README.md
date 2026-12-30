@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-An index and topic collection covering developer changelog publishing, release-notes platforms, and API change-tracking services. Change Log services help product, engineering, and developer-relations teams communicate releases, deprecations, and breaking changes to customers and integrators through structured changelog feeds, in-app widgets, and machine-readable diffs. This collection includes dedicated changelog publishing platforms like LaunchNotes, AnnounceKit, Beamer, and Canny, API specification diffing tools like oasdiff and Optic, and the broader ecosystem of API management and product-update platforms that expose changelog feeds, release notes, and version-tracking capabilities.
+An index and topic collection covering developer changelog publishing, release-notes platforms, and API change-tracking services. Change Log services help product, engineering, and developer-relations teams communicate releases, deprecations, and breaking changes to customers and integrators through structured changelog feeds, in-app widgets, and machine-readable diffs. This collection includes dedicated changelog publishing platforms like LaunchNotes, AnnounceKit, Beamer, and Canny, API specification diffing tools like oasdiff and openapi-diff, and the broader ecosystem of API management and product-update platforms that expose changelog feeds, release notes, and version-tracking capabilities.
 
 **Areas:** Changelog · Release Notes · API Versioning · Product Updates · Spec Diff · Deprecation
 

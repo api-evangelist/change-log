@@ -6,7 +6,7 @@ meta:
     deprecations, and breaking changes to customers and integrators through structured
     changelog feeds, in-app widgets, and machine-readable diffs. This collection includes
     dedicated changelog publishing platforms like LaunchNotes, AnnounceKit, Beamer,
-    and Canny, API specification diffing tools like oasdiff and Optic, and the broader
+    and Canny, API specification diffing tools like oasdiff and openapi-diff, and the broader
     ecosystem of API management and product-update platforms that expose changelog
     feeds, release notes, and version-tracking capabilities.
   tags:
@@ -123,7 +123,7 @@ features:
     and what-is-new notifications directly inside applications so users discover updates
     in context.
 - name: API Specification Diffing
-  description: Spec-diff tools like oasdiff and Optic compare OpenAPI definitions
+  description: Spec-diff tools like oasdiff and openapi-diff compare OpenAPI definitions
     across versions to detect breaking and non-breaking changes, generate structured
     changelogs, and gate releases in CI.
 - name: Release Notes Feeds and Webhooks
@@ -191,7 +191,7 @@ integrations:
   description: Open-source CLI that diffs OpenAPI specifications, detects breaking
     changes, and emits structured changelogs for CI pipelines.
 - name: Optic
-  description: API change-management platform that captures API behavior, diffs OpenAPI
+  description: Archived by its maintainers in January 2026 and no longer maintained. API change-management platform that captures API behavior, diffs OpenAPI
     specs, and produces governance-friendly changelogs.
 - name: Bump.sh
   description: API documentation and change-tracking platform that publishes versioned

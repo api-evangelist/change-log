@@ -2,7 +2,7 @@ aid: change-log
 name: Change Log
 kind: topic
 description: >-
-  An index and topic collection covering developer changelog publishing, release-notes platforms, and API change-tracking services. Change Log services help product, engineering, and developer-relations teams communicate releases, deprecations, and breaking changes to customers and integrators through structured changelog feeds, in-app widgets, and machine-readable diffs. This collection includes dedicated changelog publishing platforms like LaunchNotes, AnnounceKit, Beamer, and Canny, API specification diffing tools like oasdiff and Optic, and the broader ecosystem of API management and product-update platforms that expose changelog feeds, release notes, and version-tracking capabilities.
+  An index and topic collection covering developer changelog publishing, release-notes platforms, and API change-tracking services. Change Log services help product, engineering, and developer-relations teams communicate releases, deprecations, and breaking changes to customers and integrators through structured changelog feeds, in-app widgets, and machine-readable diffs. This collection includes dedicated changelog publishing platforms like LaunchNotes, AnnounceKit, Beamer, and Canny, API specification diffing tools like oasdiff and openapi-diff, and the broader ecosystem of API management and product-update platforms that expose changelog feeds, release notes, and version-tracking capabilities.
 type: Index
 image: https://kinlane-images.s3.amazonaws.com/shared/apis-json/apis-json-logo.jpg
 tags:
@@ -93,7 +93,7 @@ common:
   - name: In-App Release Widgets
     description: Tools like Beamer, Chameleon, and Userpilot embed changelog widgets and what-is-new notifications directly inside applications so users discover updates in context.
   - name: API Specification Diffing
-    description: Spec-diff tools like oasdiff and Optic compare OpenAPI definitions across versions to detect breaking and non-breaking changes, generate structured changelogs, and gate releases in CI.
+    description: Spec-diff tools like oasdiff and openapi-diff compare OpenAPI definitions across versions to detect breaking and non-breaking changes, generate structured changelogs, and gate releases in CI.
   - name: Release Notes Feeds and Webhooks
     description: Most changelog platforms expose RSS, Atom, JSON, or webhook feeds of release entries so other systems can react to releases programmatically.
   - name: Roadmap and Feedback Integration
@@ -135,7 +135,7 @@ common:
   - name: Oasdiff
     description: Open-source CLI that diffs OpenAPI specifications, detects breaking changes, and emits structured changelogs for CI pipelines.
   - name: Optic
-    description: API change-management platform that captures API behavior, diffs OpenAPI specs, and produces governance-friendly changelogs.
+    description: Archived by its maintainers in January 2026 and no longer maintained. API change-management platform that captures API behavior, diffs OpenAPI specs, and produces governance-friendly changelogs.
   - name: Bump.sh
     description: API documentation and change-tracking platform that publishes versioned API docs and diff-based changelogs from OpenAPI and AsyncAPI specs.
   - name: Linear
