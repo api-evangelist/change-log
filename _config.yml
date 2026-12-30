@@ -5,7 +5,7 @@ description: An index and topic collection covering developer changelog publishi
   and breaking changes to customers and integrators through structured changelog feeds,
   in-app widgets, and machine-readable diffs. This collection includes dedicated changelog
   publishing platforms like LaunchNotes, AnnounceKit, Beamer, and Canny, API specification
-  diffing tools like oasdiff and Optic, and the broader ecosystem of API management
+  diffing tools like oasdiff and openapi-diff, and the broader ecosystem of API management
   and product-update platforms that expose changelog feeds, release notes, and version-tracking
   capabilities.
 url: https://change-log.apievangelist.com
