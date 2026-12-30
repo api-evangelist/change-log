@@ -151,7 +151,7 @@ use_cases:
     breaking changes, and deprecations on platforms like LaunchNotes or Bump.sh to
     keep integrators informed.
 - name: Automated Breaking-Change Detection
-  description: Engineering teams run oasdiff or Optic in CI to detect breaking changes
+  description: Engineering teams run oasdiff or openapi-diff in CI to detect breaking changes
     between OpenAPI versions and block merges that would silently break consumers.
 - name: In-App Product Update Announcements
   description: Product teams use Beamer, AnnounceKit, or Chameleon to show in-app
