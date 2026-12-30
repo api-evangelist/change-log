@@ -109,7 +109,7 @@ common:
   - name: Public API Changelog Publishing
     description: API providers publish customer-facing changelogs of new endpoints, breaking changes, and deprecations on platforms like LaunchNotes or Bump.sh to keep integrators informed.
   - name: Automated Breaking-Change Detection
-    description: Engineering teams run oasdiff or Optic in CI to detect breaking changes between OpenAPI versions and block merges that would silently break consumers.
+    description: Engineering teams run oasdiff or openapi-diff in CI to detect breaking changes between OpenAPI versions and block merges that would silently break consumers.
   - name: In-App Product Update Announcements
     description: Product teams use Beamer, AnnounceKit, or Chameleon to show in-app changelog widgets that notify end users of new features without leaving the application.
   - name: Customer Feedback to Release Loop
